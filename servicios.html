@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios - Barbería Estilo Urbano</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <style>
+    body {
+      background-color: #111;
+      color: #eee;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #222;
+      padding: 15px 30px;
+    }
+
+    header .logo img { width: 50px; }
+    header h1 { color: #f4b400; margin-left: 10px; display: inline-block; }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a { text-decoration: none; color: #eee; font-weight: bold; }
+    nav a:hover, nav a.active { color: #f4b400; }
+
+    .services {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .services h2 {
+      color: #f4b400;
+      margin-bottom: 30px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .service-card {
+      background-color: #222;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .service-card:hover { transform: translateY(-5px); }
+
+    .service-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .service-card h3 { color: #f4b400; margin-bottom: 10px; }
+    .service-card p { margin-bottom: 15px; }
+    .service-card .btn {
+      background-color: #f4b400;
+      color: #111;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .service-card .btn:hover { background-color: #ffa000; color: white; }
+
+    footer {
+      background-color: #222;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      color: #ccc;
+    }
+
+    footer .social a {
+      color: #f4b400;
+      margin: 0 5px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="img/logo.png" alt="Logo Barbería">
+    <h1>Barbería Estilo Urbano</h1>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html" class="active">Servicios</a></li>
+      <li><a href="precios.html">Precios</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="productos.html">Productos</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="services">
+  <h2>Nuestros Servicios</h2>
+  <div class="service-grid">
+
+    <div class="service-card">
+      <img src="img/corte1.jpg" alt="Corte Clásico">
+      <h3>✂️ Corte Clásico</h3>
+      <p>Corte elegante y profesional adaptado a tu estilo.</p>
+      <p>Precio: L. 150</p>
+      <button class="btn">Reservar Cita</button>
+    </div>
+
+    <div class="service-card">
+      <img src="img/barba.jpg" alt="Arreglo de Barba">
+      <h3>🧔 Arreglo de Barba</h3>
+      <p>Perfilado y cuidado profesional con productos premium.</p>
+      <p>Precio: L. 120</p>
+      <button class="btn">Reservar Cita</button>
+    </div>
+
+    <div class="service-card">
+      <img src="img/spa.jpg" alt="Spa Capilar">
+      <h3>💆 Spa Capilar</h3>
+      <p>Tratamiento nutritivo y relajante para el cabello.</p>
+      <p>Precio: L. 200</p>
+      <button class="btn">Reservar Cita</button>
+    </div>
+
+    <div class="service-card">
+      <img src="img/tinte.jpg" alt="Tinte y Color">
+      <h3>🎨 Tinte & Color</h3>
+      <p>Colores modernos aplicados por expertos en tendencias urbanas.</p>
+      <p>Precio: L. 300</p>
+      <button class="btn">Reservar Cita</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Barbería Estilo Urbano | Síguenos en:</p>
+  <div class="social">
+    <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">WhatsApp</a>
+  </div>
+</footer>
+
+</body>
+</html>

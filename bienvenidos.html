@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Royal Face Barber Shop</title>
+
+  <!-- Fuente moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      font-family: 'Poppins', sans-serif;
+      background-color: #111;
+      color: #fff;
+    }
+
+    .inicio {
+      height: 100vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                  url('https://source.unsplash.com/1600x900/?barber,style') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+      position: relative;
+    }
+
+    .contenido {
+      max-width: 800px;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+      animation: fadeIn 2s ease;
+    }
+
+    .contenido img {
+      width: 180px;
+      margin-bottom: 20px;
+      border-radius: 50%;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+      transition: transform 0.4s ease;
+    }
+
+    .contenido img:hover {
+      transform: scale(1.1);
+    }
+
+    h1 {
+      font-size: 3em;
+      font-weight: 800;
+      margin-bottom: 15px;
+      color: #ff3b3f;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+      animation: slideIn 1.5s ease;
+    }
+
+    p {
+      font-size: 1.2em;
+      margin-bottom: 25px;
+      color: #f1f1f1;
+      animation: fadeIn 2.5s ease;
+    }
+
+    .boton {
+      background: linear-gradient(45deg, #ff3b3f, #ff7b00);
+      color: white;
+      padding: 15px 35px;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 50px;
+      transition: all 0.4s ease;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .boton:hover {
+      background: linear-gradient(45deg, #000, #333);
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    }
+
+    /* Animaciones */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideIn {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="inicio">
+    <div class="contenido">
+      <img src="imagenes/RFBS.PNG" alt="Logo Barber Shop">
+      <h1>Bienvenido a Royal Face Barber Shop</h1>
+      <p>Donde el estilo y la elegancia se encuentran en cada corte.</p>
+      <a href="login.html" class="boton">Conoce más</a>
+    </div>
+  </section>
+
+</body>
+</html>

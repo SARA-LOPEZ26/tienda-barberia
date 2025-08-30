@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbería Estilo Urbano</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #111;
+      color: #eee;
+    }
+
+    /* NAVBAR */
+    nav {
+      background-color: #222;
+      padding: 15px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: #eee;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 1px;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f4b400;
+    }
+
+    /* HERO */
+    .hero {
+      background: url('https://i.ibb.co/0Yy3Mcn/barber-bg.jpg') no-repeat center center/cover;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background-color: #f4b400;
+      color: black;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #d49a00;
+      color: white;
+    }
+
+    /* SERVICIOS */
+    .services {
+      padding: 50px 20px;
+      background-color: #1a1a1a;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #f4b400;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .service {
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .service:hover {
+      transform: translateY(-5px);
+    }
+
+    .service h3 {
+      color: #f4b400;
+      margin-bottom: 10px;
+    }
+
+    /* PRECIOS */
+    .pricing {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .pricing h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #f4b400;
+    }
+
+    .price-list {
+      max-width: 600px;
+      margin: auto;
+      text-align: left;
+    }
+
+    .price-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid #333;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    footer .social a {
+      margin: 0 10px;
+      color: #f4b400;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    footer .social a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="contactos.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>Barbería Estilo Urbano</h1>
+      <p>Donde el estilo y la elegancia se encuentran 💈</p>
+      <a href="#servicios" class="btn">Reserva tu cita</a>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios">
+    <h2>Servicios</h2>
+    <div class="service-grid">
+      <div class="service">
+        <h3>✂️ Corte Clásico</h3>
+        <p>Un corte limpio y elegante adaptado a tu estilo.</p>
+      </div>
+      <div class="service">
+        <h3>🧔 Arreglo de Barba</h3>
+        <p>Perfilado y cuidado profesional para tu barba.</p>
+      </div>
+      <div class="service">
+        <h3>💆 Spa Capilar</h3>
+        <p>Tratamiento relajante y nutritivo para tu cabello.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRECIOS -->
+  <section class="pricing" id="precios">
+    <h2>Precios</h2>
+    <div class="price-list">
+      <div class="price-item"><span>Corte de Cabello</span><span>L. 150</span></div>
+      <div class="price-item"><span>Arreglo de Barba</span><span>L. 120</span></div>
+      <div class="price-item"><span>Corte + Barba</span><span>L. 230</span></div>
+      <div class="price-item"><span>Spa Capilar</span><span>L. 200</span></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contacto">
+    <p>© 2025 Barbería Estilo Urbano | Todos los derechos reservados</p>
+    <div class="social">
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">WhatsApp</a>
+    </div>
+  </footer>
+
+</body>
+</html>
+

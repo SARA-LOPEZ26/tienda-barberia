@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservar Cita - Barbería</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #111, #1a1a1a);
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #eee;
+    }
+
+    .form-container {
+      max-width: 500px;
+      margin: 50px auto;
+      background: #222;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    }
+
+    h2 { text-align: center; color: #f4b400; margin-bottom: 30px; }
+
+    input, select, button {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+    }
+
+    input, select { background-color: #333; color: #eee; }
+    input:focus, select:focus { outline: 2px solid #f4b400; }
+
+    button {
+      background-color: #25D366; /* verde WhatsApp */
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover { background-color: #128C7E; }
+  </style>
+</head>
+<body>
+
+<div class="form-container">
+  <h2>Reservar Cita</h2>
+  <form id="reservaForm">
+    <input type="text" id="nombre" placeholder="Nombre completo" required>
+    <input type="email" id="correo" placeholder="Correo electrónico" required>
+    <input type="tel" id="telefono" placeholder="Teléfono">
+    <select id="servicio" required>
+      <option value="">Selecciona un servicio</option>
+      <option value="Corte Clásico">Corte Clásico</option>
+      <option value="Arreglo de Barba">Arreglo de Barba</option>
+      <option value="Spa Capilar">Spa Capilar</option>
+      <option value="Tinte & Color">Tinte & Color</option>
+    </select>
+    <input type="date" id="fecha" required>
+    <input type="time" id="hora" required>
+    <button type="submit">Enviar por WhatsApp</button>
+  </form>
+</div>
+
+<script>
+document.getElementById("reservaForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const nombre = document.getElementById("nombre").value;
+  const correo = document.getElementById("correo").value;
+  const telefono = document.getElementById("telefono").value;
+  const servicio = document.getElementById("servicio").value;
+  const fecha = document.getElementById("fecha").value;
+  const hora = document.getElementById("hora").value;
+
+  // Número de WhatsApp (con código de país, sin +)
+  const telefonoWhatsApp = "50499999999"; // reemplaza con tu número
+
+  // Crear mensaje
+  const mensaje = `*Nueva Reserva*\nNombre: ${nombre}\nCorreo: ${correo}\nTeléfono: ${telefono}\nServicio: ${servicio}\nFecha: ${fecha}\nHora: ${hora}`;
+
+  // Codificar mensaje
+  const url = `https://wa.me/${telefonoWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+
+  // Abrir WhatsApp
+  window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
